@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "school": { "name": "Comenius-Gymnasium Datteln", "state": "NW",
+              "address": "Südring 150, 45711 Datteln",
+              "phone": "02363 37470", "email": "info@cg-datteln.de" },
+  "rulesSource": {
+    "url": "https://www.comenius-gymnasium-datteln.de/unsere-schule/schulordnung/",
+    "contentSelector": "main",
+    "sectionPattern": "^§\\s*\\d+",
+    "subsectionPattern": "^\\d+\\.\\d+",
+    "easyLanguagePdfUrl": null
+  },
+  "contacts": [
+    { "id": "sl", "role": "Schulleitung", "name": "Dr. Alexia Benthaus", "email": "a.benthaus@cg-datteln.de", "grades": ["all"], "order": 1 },
+    { "id": "stsl", "role": "Stellvertretende Schulleitung", "name": "Christian Lindemann", "email": "c.lindemann@cg-datteln.de", "grades": ["all"], "order": 2 },
+    { "id": "ok", "role": "Oberstufenkoordination", "name": "Anja Schäfer", "email": "a.schaefer@cg-datteln.de", "grades": ["EF","Q1","Q2"], "order": 3 },
+    { "id": "stok", "role": "Stellvertretung Oberstufenkoordination", "name": "KLaus Tschismar", "email": "k.tschismar@cg-datteln.de", "grades": ["EF","Q1","Q2"], "order": 4 },
+    { "id": "mk", "role": "Mittelstufenkoordination", "name": "Meinolf Scheumann", "email": "m.scheumann@cg-datteln.de", "grades": ["7","8","9","10"], "order": 5 },
+    { "id": "stmk", "role": "Stellvertretung Mittelstufenkoordination", "name": "Marion Ilgner", "email": "m.ilgner@cg-datteln.de", "grades": ["7","8","9","10"], "order": 7 },
+    { "id": "ek", "role": "Erprobungsstufenkoordination", "name": "Dr. Christiane Scheumann", "email": "c.scheumann@cg-datteln.de", "grades": ["5","6"], "order": 7 },
+    { "id": "stek", "role": "Stellvertretung Erprobungsstufenkoordination", "name": "Dr. Christiane Scheumann", "email": "h.gaede@cg-datteln.de", "grades": ["5","6"], "order": 8 },
+    { "id": "sek", "role": "Sekretariat", "name": "Hauptgebäude", "email": "info@cg-datteln.de", "phone": "02363 37470", "grades": ["all"], "order": 9 }
+  ],
+  "infoBoxes": [
+    { "id": "sick", "title": "Krank?", "text": "Eltern melden dich bis 7:45 Uhr über IServ ab.", "rulesAnchor": "5.1" },
+    { "id": "leave", "title": "Beurlaubung?", "text": "Mail an Klassen- oder Stufenleitung, in der Regel drei Schultage vorher.", "rulesAnchor": "5.2" }
+  ],
+  "examRules": [
+    { "level": "SekI", "grades": ["5","6","7","8","9","10"], "maxPerDay": 1, "maxPerWeek": 2,
+      "countsTypes": ["klassenarbeit"], "source": "RdErl. MSW NRW vom 05.05.2015", "severity": "violation",
+      "contactId": "mk" },
+    { "level": "SekII", "grades": ["EF","Q1","Q2"], "maxPerDay": 1, "recommendedMaxPerWeek": 2,
+      "countsTypes": ["klausur"], "source": "VVzAPO-GOSt", "severity": "advice", "contactId": "ok" }
+  ],
+  "bellSchedule": [
+    { "period": 1, "start": "08:00", "end": "08:45" },
+    { "period": 2, "start": "08:50", "end": "09:35" },
+    { "period": 3, "start": "09:55", "end": "10:40" },
+    { "period": 4, "start": "10:45", "end": "11:30" },
+    { "period": 5, "start": "11:50", "end": "12:35" },
+    { "period": 6, "start": "12:40", "end": "13:25" },
+    { "period": 7, "start": "13:30", "end": "14:15" },
+    { "period": 8, "start": "14:25", "end": "15:10" },
+    { "period": 9, "start": "15:10", "end": "15:55" },
+    { "period": 10, "start": "16:00", "end": "16:45" },
+    { "period": 11, "start": "16:45", "end": "17:30" }
+  ],
+  "holidays": [
+    { "name": "Weihnachtsferien", "start": "2026-12-23", "end": "2027-01-06" }
+  ],
+  "webuntis": { "server": "https://neilo.webuntis.com/WebUntis/", "school": "comenius-gym-datteln" },
+  "links": [ { "title": "IServ", "url": "cg-datteln.de" },
+             { "title": "Kalender", "url": "https://www.comenius-gymnasium-datteln.de/aktuelles/kalender/" } ]
+}
